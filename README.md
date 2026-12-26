@@ -2,12 +2,16 @@
 
 A URL shortener built to keep serving redirects under heavy load: Spring Boot, Valkey, PostgreSQL and Kubernetes.
 
-[Architecture](ARCHITECTURE.md) · [Load test results](load_tests/PERFORMANCE_RESULTS.md) · [Environments](ENVIRONMENTS.md)
+[Demo video](#demo) · [Architecture](ARCHITECTURE.md) · [Load test results](load_tests/PERFORMANCE_RESULTS.md) · [Environments](ENVIRONMENTS.md)
 
 [![CI Gate](https://github.com/Sarcastic-Soul/springboot-url-shortner/actions/workflows/k6-gate.yml/badge.svg)](https://github.com/Sarcastic-Soul/springboot-url-shortner/actions/workflows/k6-gate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ![TrimURL, a URL shortener, with its web app and the path a redirect takes through the caches](docs/cover.png)
+
+## Demo
+
+https://github.com/user-attachments/assets/aac96858-d834-4734-870e-3b60ef66e5f8
 
 ## Why it is interesting
 
